@@ -1,0 +1,14 @@
+# Data (recreated by the scripts)
+vintages_wb/
+processed/
+*.csv.gz
+illinois_*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
